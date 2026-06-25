@@ -1,6 +1,6 @@
 package SPVM::Errno;
 
-our $VERSION = "0.098";
+our $VERSION = "0.099";
 
 1;
 
