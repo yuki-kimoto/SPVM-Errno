@@ -1,6 +1,6 @@
 package SPVM::Errno;
 
-our $VERSION = "0.099";
+our $VERSION = "0.100";
 
 1;
 
@@ -10,7 +10,7 @@ SPVM::Errno - Error Numbers
 
 =head1 Description
 
-Errno class in L<SPVM> has methods to manipulate L<errno|https://linux.die.net/man/3/errno> in the C language.
+Errno class in L<SPVM> manipulates L<errno|https://linux.die.net/man/3/errno> in the C language.
 
 =head1 Usage
 

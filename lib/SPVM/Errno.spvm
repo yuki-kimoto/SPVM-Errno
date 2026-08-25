@@ -2,7 +2,7 @@
 # MIT License
 
 class Errno {
-  version "0.099";
+  version "0.100";
   
   native static method errno : int ();
   
