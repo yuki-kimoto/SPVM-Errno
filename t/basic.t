@@ -1,12 +1,15 @@
 use Test::More;
 use strict;
 use warnings;
-use FindBin;
-use lib "$FindBin::Bin/lib";
+use lib "t/lib";
 
-BEGIN { $ENV{SPVM_BUILD_DIR} = "$FindBin::Bin/.spvm_build"; }
-
+use SPVM::Errno;
 use SPVM 'Errno';
+
+my $api = SPVM::api();
+
+# Start objects count
+my $start_memory_blocks_count = $api->get_memory_blocks_count();
 
 my $os = $^O;
 my $is_linux   = ($os eq 'linux');
@@ -91,5 +94,16 @@ subtest "Checking WSA* constants on $os" => sub {
         }
     }
 };
+
+# Version
+{
+  is($SPVM::Errno::VERSION, $api->get_version_string('Errno'));
+}
+
+$api->destroy_runtime_permanent_vars;
+
+# All object is freed
+my $end_memory_blocks_count = $api->get_memory_blocks_count;
+is($end_memory_blocks_count, $start_memory_blocks_count);
 
 done_testing;
