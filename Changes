@@ -1,5 +1,9 @@
 Version history for SPVM::Errno
 
+0.101 2026-08-25
+  [Internal Changes]
+    - Do not use eval_error_id in doc.
+    
 0.100 2026-08-25
   [Requirement Changes]
     - Require SPVM 0.990196.
