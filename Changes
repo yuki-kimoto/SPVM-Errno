@@ -1,59 +1,61 @@
+Version history for SPVM::Errno
+
 0.100 2026-08-25
   [Requirement Changes]
-    * Require SPVM 0.990196.
+    - Require SPVM 0.990196.
   [Internal Changes]
-    * Change config extension from .config to .build.
+    - Change config extension from .config to .build.
 0.099 2026-06-25
   [Requirement Changes]
-    * Require SPVM 0.990191.
+    - Require SPVM 0.990191.
   [Test Improvement]
-    * Add CIs for MSVC.
+    - Add CIs for MSVC.
   [Support Improvement]
-    * Support MSVC.
+    - Support MSVC.
 0.098 2026-03-10
   [Internal Changes]
-    * Use native types in all places.
+    - Use native types in all places.
   [Requirement Changes]
-    * Require SPVM 0.990143.
+    - Require SPVM 0.990143.
 0.097 2025-02-24
   [Bug Fix]
-    * Fix a bug where some Errno constants (such as EBADFD) disappeared on certain environments due to the C99 portability changes in version 0.096. This was resolved by properly defining _XOPEN_SOURCE and _DEFAULT_SOURCE in the native code.  [Test]
-    * Add a comprehensive and strict test suite that validates all 100+ Errno/WSA constants against native OS values for Linux, macOS, and Windows.
+    - Fix a bug where some Errno constants (such as EBADFD) disappeared on certain environments due to the C99 portability changes in version 0.096. This was resolved by properly defining _XOPEN_SOURCE and _DEFAULT_SOURCE in the native code.  [Test]
+    - Add a comprehensive and strict test suite that validates all 100+ Errno/WSA constants against native OS values for Linux, macOS, and Windows.
   
 0.096 2025-02-23
   [Changes]
-    * Change the C language standard from GNU99 to C99 to improve portability.
+    - Change the C language standard from GNU99 to C99 to improve portability.
 0.095 2026-01-30
   [Requirement Changes]
-    * Require SPVM 0.990120.
+    - Require SPVM 0.990120.
   [Internal Changes]
-    * Use die native API in native classes instead of die_v2.
+    - Use die native API in native classes instead of die_v2.
 0.094 2026-01-28
   [Requirement Changes]
-    * Require SPVM 0.990119.
+    - Require SPVM 0.990119.
   [Internal Changes]
-    * Use die_v2 native API in native classes.
+    - Use die_v2 native API in native classes.
 0.093 2025-01-23
   [Requirement Changes]
-    * Require SPVM 0.990042.
+    - Require SPVM 0.990042.
   [Test Improvement]
-    * Call Fn#destroy_runtime_permanent_vars method in the end of tests.
+    - Call Fn#destroy_runtime_permanent_vars method in the end of tests.
     
 0.092 2023-12-26
   [Bug Fix]
-    * Fix the bug that FILE_NAME in native source file does not have the file scope.
-    * Fix the bug that FILE_NAME is wrong name.
+    - Fix the bug that FILE_NAME in native source file does not have the file scope.
+    - Fix the bug that FILE_NAME is wrong name.
 0.091 2023-12-07
   [Document Fix]
-    * Add the doc of the set_errno method to the Errno class.
+    - Add the doc of the set_errno method to the Errno class.
   [New Features]
-    * Add the strerror method to the Errno class.
+    - Add the strerror method to the Errno class.
 
 0.090003 2023-10-01
   [Exception Message Changes]
-    * Improve English of exception messages.
+    - Improve English of exception messages.
   [Document Changes]
-    * Improve documents.
+    - Improve documents.
 0.090002 2023-06-09
   [Prerequirement Changes]
     SPVM 0.989002+ is required.
@@ -62,18 +64,18 @@
     SPVM is 0.976+ is required.
 0.090 2023-05-10
   [License Change]
-    * The license is changed to MIT License.
+    - The license is changed to MIT License.
   [New Features]
-    * The version string can be got.
+    - The version string can be got.
 0.08 2023-04-08
   [Changes]
-    * Removed unneeded cpanm file.
+    - Removed unneeded cpanm file.
 0.07 2023-02-08
   [Prerequirement Changes]
-    * SPVM 0.9691+ is needed.
+    - SPVM 0.9691+ is needed.
 0.06 2022-09-16
   [New Features]
-    * Add the methods that return the error numbers of Winsock to the Errno class.
+    - Add the methods that return the error numbers of Winsock to the Errno class.
     
       static method WSAEACCES : int ();
 
@@ -175,17 +177,17 @@
 
       static method WSAEWOULDBLOCK : int ();
   [Test Fix]
-    * Fix the test bug that the tests failed on Windows.
+    - Fix the test bug that the tests failed on Windows.
 
 0.05 2022-08-31
   [Incompativle Changes]
-    * All constant methods set the class id of Error::NotSupported to the error if the constant is not supported on the system.
+    - All constant methods set the class id of Error::NotSupported to the error if the constant is not supported on the system.
   [Requirement Changes]
-    * SPVM 0.9648 is required.
+    - SPVM 0.9648 is required.
   [Bug Fix]
-    * Fux the bug that native file name is wrong. This is changed from "Sys/Stat.c" to "Sys/Errno.c".
+    - Fux the bug that native file name is wrong. This is changed from "Sys/Stat.c" to "Sys/Errno.c".
   [Exception Message Improvement]
-    * Exception messages are improved
+    - Exception messages are improved
       [Before]
       X is not defined in this system
       [After]
@@ -193,15 +195,15 @@
     
 0.04 2022-07-12
   [Fix Testing Bugs]
-    * Fix the testing bug that when a errno doesn't eixsts in the system, the test fails.
+    - Fix the testing bug that when a errno doesn't eixsts in the system, the test fails.
 0.03 2022-07-11
   [Fix Testing Bugs]
-    * Fix the testing bug that when a errno doesn't eixsts in the system, the test fails.
+    - Fix the testing bug that when a errno doesn't eixsts in the system, the test fails.
 0.02 2022-07-07
   [Changes]
-    * Add tests.
+    - Add tests.
   
 0.01 2022-07-06
   [Changes]
-    * First release.
+    - First release.
   
